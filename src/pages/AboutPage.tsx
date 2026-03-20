@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Award, Globe, Building2, Users, User, UserCheck, Settings, Shield, Target, Eye, ShieldCheck, PenTool, CheckCircle2 } from 'lucide-react'
+import { Award, Globe, Building2, Users, Target, Eye, ShieldCheck, PenTool, CheckCircle2 } from 'lucide-react'
 
 const team = [
   {

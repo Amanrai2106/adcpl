@@ -40,7 +40,7 @@ const showcaseProjects = [
   }
 ]
 
-const ProjectItem = ({ project, index }: { project: typeof showcaseProjects[0], index: number }) => {
+const ProjectItem = ({ project }: { project: typeof showcaseProjects[0] }) => {
   const containerRef = useRef(null)
   const { scrollYProgress } = useScroll({
     target: containerRef,
@@ -143,7 +143,7 @@ const ProjectShowcase = () => {
   return (
     <section id="projects" className="relative bg-midnight">
       {showcaseProjects.map((project, index) => (
-        <ProjectItem key={index} project={project} index={index} />
+        <ProjectItem key={index} project={project} />
       ))}
     </section>
   )

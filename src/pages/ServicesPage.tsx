@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Trees, Building, PawPrint, Landmark, CheckCircle2, LayoutGrid, Droplets, Sparkles, Home, Briefcase, Palette, ArrowRight } from 'lucide-react'
+import { Trees, Building, PawPrint, Landmark, CheckCircle2, LayoutGrid, Droplets, Sparkles, Briefcase, Palette, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 const serviceCategories = [
